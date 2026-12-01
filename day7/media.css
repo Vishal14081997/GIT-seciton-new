@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+.card{
+    flex: 1;
+   background-color: red; 
+   padding: 30px;
+   text-align: center;
+   font-size: 24px;
+}
+@media (max-width:768px) {
+    .card{
+        font-size: 16px;
+        background-color: aqua;
+        border-radius: 10px;
+    }
+}
+@media (max-width:600px) {
+    .card{
+        font-size: 14px;
+        background: black;
+        color: white;
+    }
+}
+@media (min-width:768px) {
+    .card{
+        color: burlywood;
+        font-weight: 800;
+    }
+}
